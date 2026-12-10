@@ -1,3 +1,43 @@
+# Public Budget Analysis
+
+## Project overview
+
+Brazilian federal, state and municipal budget data.
+
+## Research or development question
+
+How do revenue and expenditure profiles differ across government levels?
+
+## Objectives and proposed methodology
+
+Harmonize fiscal classifications and distinguish budget authorization from execution.
+
+## Data and evidence
+
+Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+
+## Repository structure
+
+The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
+
+## Reproducibility and limitations
+
+Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
+
+## Project status
+
+Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
+
+## Licensing
+
+Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+
+---
+
+## Historical project documentation
+
+The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+
 # 📊 Orçamento Público – Análise  
 Exploração e visualização de dados orçamentários federais, estaduais e municipais. O objetivo é tornar mais acessível a compreensão do fluxo de receitas e despesas públicas no Brasil, promovendo transparência e contribuindo para a tomada de decisão em políticas públicas.
 
